@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard App</title>
+    <style>
+        /* Estilos simulando a interface de um Aplicativo Mobile */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 380px;
+            background-color: #ffffff;
+            border-radius: 30px;
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border: 8px solid #333; /* Simula a borda do celular */
+        }
+
+        .app-header {
+            background: linear-gradient(135deg, #6e00ff, #430099);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .app-header h1 {
+            margin: 0;
+            font-size: 1.4rem;
+        }
+
+        .app-header p {
+            margin: 5px 0 0 0;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        .app-content {
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        /* Simulador de Mensagem de Zap/SMS */
+        .chat-bubble {
+            background-color: #e2f7cb;
+            padding: 15px;
+            border-radius: 15px;
+            border-top-left-radius: 0;
+            margin-bottom: 25px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .chat-bubble .meta {
+            font-size: 0.75rem;
+            color: #e53935;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .chat-bubble p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .chat-bubble .link-suspeito {
+            color: #0066cc;
+            text-decoration: underline;
+            word-break: break-all;
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* Cards de Alerta do App */
+        .alert-card {
+            background-color: #fff;
+            border-left: 5px solid #ff9800;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .alert-card.danger {
+            border-left-color: #e53935;
+        }
+
+        .alert-card h4 {
+            margin: 0 0 5px 0;
+            font-size: 1rem;
+            color: #222;
+        }
+
+        .alert-card p {
+            margin: 0;
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        .btn-action {
+            display: block;
+            background-color: #e53935;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: background 0.2s;
+        }
+
+        .btn-action:hover {
+            background-color: #c62828;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <div class="app-header">
+            <h1>PhishGuard Mobile</h1>
+            <p>Analisador de Links e Mensagens</p>
+        </div>
+
+        <div class="app-content">
+            
+            <div class="section-title">Mensagem Suspeita Detectada</div>
+            <div class="chat-bubble">
+                <span class="meta">⚠️ Remetente Desconhecido</span>
+                <p>URGENTE: Seu CPF restrito! Evite o bloqueio judicial de sua conta hoje. Regularize agora pelo link:</p>
+                <span class="link-suspeito">http://regularizar-cpf-urgente.net/painel</span>
+            </div>
+
+            <div class="section-title">Sinais de Alerta Encontrados</div>
+            
+            <div class="alert-card danger">
+                <h4>1. Domínio Falso (Link Suspeito)</h4>
+                <p>O endereço termina em '.net/painel' e não utiliza os canais ou o domínio oficial do governo ou do seu banco.</p>
+            </div>
+
+            <div class="alert-card">
+                <h4>2. Senso de Urgência Psicológica</h4>
+                <p>A mensagem usa termos como 'URGENTE' e 'Evite o bloqueio hoje' para te forçar a agir sem pensar.</p>
+            </div>
+
+            <a href="#" class="btn-action">Reportar e Bloquear</a>
+
+        </div>
+    </div>
+
+</body>
+</html>
